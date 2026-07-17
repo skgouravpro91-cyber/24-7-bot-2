@@ -4,9 +4,9 @@ const app = express();
 
 // --- CONFIGURATION ---
 const config = {
-    host: 'YOUR_SERVER_IP', 
-    port: 25565,            
-    username: 'FlickZZ',    
+    host: 'ELITE_MC.aternos.me', 
+    port: 58790,            
+    username: 'AFK BOT',    
     version: '1.16.5',      
     password: 'password123'
 };
